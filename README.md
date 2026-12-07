@@ -6,7 +6,7 @@
 ### Current Focus:
 - **Data Visualisation:** Crafting compelling visual narratives with Excel, Python and Power BI.
 - **Python:** Developing proficiency in Python for efficient data manipulation, analysis and visualisation.
-- **SQL:** Enhancing SQL skills to efficiently query and manage healthcare databases and datasets, ensuring robust data extraction and analysis.
+- **SQL:** Enhancing SQL skills to efficiently query and manage databases and datasets, ensuring robust data extraction and analysis.
 
 ### Collaboration and Learning:
 - Actively seeking collaboration opportunities with fellow data enthusiasts and mentors.
