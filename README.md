@@ -4,16 +4,16 @@
 
 
 ### Current Focus:
-- **Data Visualisation:** Crafting compelling visual narratives with Excel, Power BI, Tableau, and ggplot2 in R to convey complex healthcare and public health trends and patterns.
-- **Python:** Developing proficiency in Python for efficient data manipulation, analysis, and integration within the healthcare context.
+- **Data Visualisation:** Crafting compelling visual narratives with Excel, Python and Power BI.
+- **Python:** Developing proficiency in Python for efficient data manipulation, analysis and visualisation.
 - **SQL:** Enhancing SQL skills to efficiently query and manage healthcare databases and datasets, ensuring robust data extraction and analysis.
 
 ### Collaboration and Learning:
-- Actively seeking collaboration opportunities with fellow data enthusiasts, healthcare professionals, and experts in the field.
-- Dedicated to continuous learning, regularly updating my knowledge base with the latest advancements in healthcare analytics and data science.
+- Actively seeking collaboration opportunities with fellow data enthusiasts and mentors.
+- Dedicated to continuous learning, regularly updating my knowledge base with the latest advancements in data analytics and BI development.
 
 ### Connect with Me:
-- Reach out if you share a passion for healthcare data analytics or if you're interested in collaborating on projects that make a meaningful impact on clinical outcomes.
+- Reach out if you share a passion for data analytics or if you're interested in collaborating on projects.
 
 Let's connect, learn, and contribute to the transformative power of data in healthcare! 🌟
 
